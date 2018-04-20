@@ -69,5 +69,14 @@ team.getPlayers().forEach(new Consumer<Player>() {
 			  public void accept(Player p) {
 			      p.printName();
 			  } });
+```
+The previews implementations made the code too bored and so big. To resolve this subject, it was create news commands and ways to write code, using lambda, that in the easy words, the meaning is the easiest way to implement an single method interface. The Consumer showed before is an good example of it. So code below make real the first lambda commands to print player. 
 ```java
-The previews implementation were the code too bored and so big. To improv 
+Consumer<Player> shower = p -> p.printName();
+team.getPlayers().forEach(shower);
+``` 
+And it can turn better and short. 
+```java
+team.getPlayers().forEach(p -> p.printName());
+```
+Well, the lambda is not a monster. Until now. ;) 
