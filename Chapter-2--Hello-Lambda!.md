@@ -15,7 +15,9 @@ public class Player {
         System.out.println("The player name is: " + name);
     }
 ```  
-Then I have created another new entity named 'Team' to join players and return then in two ways: a mutable team where I can modify players and an immutable team where it is forbidden change the players.
+Then I have created another new entity named 'Team' to join players and return then in two ways: 
+* a mutable team where I can modify players 
+* an immutable team where it is forbidden change the players.
 ```java
 public class Team {
     private List<Player> players;
@@ -43,14 +45,14 @@ The main method start instantiating a new team.
 ```java
 Team team = Team.getImmutableTeam();
 ```
-Then, the next step was to show how the loop was made before the java 8, of course, we have another ways to do this functionality, but the explanation way is the easiest.
+Then, the next step was to show how the loop was made before the java 8, of course, we have another ways to do this functionality, but the explanation way is the easiest, at least for me.
 ```java
 for (Player p : team.getPlayers()) {
     p.printName();
 }
 ``` 
-So, in this moment, we really started the java 8 concepts, and the beginning was made using the new List method called 'forEach'. The forEach method receive an java.util.function.Consumer that is a new single default method interface from java 8.
-The first use of forEach was creating a 'ShowerPlayer' class. This class implements a Consumer interface and implements the single method. For this case, we are printing the name of a player.  
+Until here, more from the same, the old school... So, in this moment, we really started the java 8 concepts, and the beginning was made using the new List method called 'forEach'. The **forEach** method receive an **java.util.function.Consumer** that is a new single default method interface from java 8.
+The first use of forEach was using a 'ShowerPlayer' class. This class implements a Consumer interface and implements the single method. For this case, we are printing the name of a player.  
 ```java
 public class ShowerPlayer implements Consumer<Player> {
     @Override
@@ -62,7 +64,7 @@ The use of the new Consumer class was showed like below.
 ```java
 team.getPlayers().forEach(new ShowerPlayer());
 ```
-The use can be done using anonymous classes, like this.
+Another alternative can be done using anonymous classes,avoiding create the 'ShowerPlayer' class.
 ```java
 team.getPlayers().forEach(new Consumer<Player>() {
 			  @Override
@@ -70,7 +72,7 @@ team.getPlayers().forEach(new Consumer<Player>() {
 			      p.printName();
 			  } });
 ```
-The previews implementations made the code too bored and so big. To resolve this subject, it was create news commands and ways to write code, **using lambda, that in the easy words, the meaning is the easiest way to implement an single method interface. ** The Consumer showed before is an good example of it. So code below make real the first lambda commands to print player. 
+The previews implementations made the code too bored and so big. To resolve this subject, it was create news commands and ways to write code, **using lambda, that in the easy words, the meaning is the easiest way to implement an single method interface.** The Consumer showed before is an good example of it. So code below make real the first lambda commands to print player. 
 ```java
 Consumer<Player> shower = p -> p.printName();
 team.getPlayers().forEach(shower);
