@@ -61,7 +61,7 @@ public class ShowerPlayer implements Consumer<Player> {
 The use of the new Consumer class was showed like below.
 ```java
 team.getPlayers().forEach(new ShowerPlayer());
-```java
+```
 The use can be done using anonymous classes, like this.
 ```java
 team.getPlayers().forEach(new Consumer<Player>() {
