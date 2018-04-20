@@ -1,4 +1,4 @@
-## Chapter 2 - Hello Hello lambda - here is from the earth! 
+## Chapter 2 - Hello lambda - here is from the earth! 
 
 ### 1 - Creating entities 
 
@@ -70,7 +70,7 @@ team.getPlayers().forEach(new Consumer<Player>() {
 			      p.printName();
 			  } });
 ```
-The previews implementations made the code too bored and so big. To resolve this subject, it was create news commands and ways to write code, using lambda, that in the easy words, the meaning is the easiest way to implement an single method interface. The Consumer showed before is an good example of it. So code below make real the first lambda commands to print player. 
+The previews implementations made the code too bored and so big. To resolve this subject, it was create news commands and ways to write code, **using lambda, that in the easy words, the meaning is the easiest way to implement an single method interface. ** The Consumer showed before is an good example of it. So code below make real the first lambda commands to print player. 
 ```java
 Consumer<Player> shower = p -> p.printName();
 team.getPlayers().forEach(shower);
