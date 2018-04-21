@@ -70,7 +70,7 @@ Validator<Integer> oddValidator = new Validator<Integer>() {
 };
 System.out.println("Is 5 odd? " + oddValidator.isValid(5));
 ``` 
-Finally I wrote a lambda expression to get the same result, reaching a more beautiful code.   
+Finally I wrote a lambda expression to get the same result, reaching a more beautiful code or at least easier to read. 
 ```java
 Validator<Integer> oddValidatorLambda = value -> value % 2 != 0;
 System.out.println("Is 5 odd? " + oddValidatorLambda.isValid(5));
