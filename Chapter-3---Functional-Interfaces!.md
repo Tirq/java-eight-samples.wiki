@@ -1,7 +1,7 @@
 ## Chapter 3 - Functional Interfaces - One method! 
 
-### 1 - Java funcional interfaces examples
-Like said before, the Java compiler only can execute lambda commands in functional interfaces. **Functional interfaces are interfaces where exist just one abstract method**. It's important say that all interface methods are public and abstract by default.
+### 1 - Java Funcional Interfaces examples
+Like said before, the Java compiler only can execute lambda commands in Functional Interfaces. **Functional Interfaces are interfaces where exist just one abstract method**. It's important say that all interface methods are public and abstract by default.
 To elucidate this explanation, I have created a main class named "Chapter3", and in the first lines can be saw examples using two very commons internal java interfaces:
 
 The first one is the 'Runnable', that used with threads and its implementation before Java 8 was like below.
@@ -47,4 +47,12 @@ And to finish this example, the loved single line code implementation.
 btn.addActionListener(e -> System.out.println("Button clicked ..."));
 ```  
 
-### 2 - My owner funcional interfaces
+### 2 - My own Functional Interface
+It's very easy to create your own Funcional Interface and not to special need be done, the Java compiler has the power to identify a Functional Interface just by its structure. There is an optional Java annotation called '@FunctionalInterface' who can be used or not. But why optional? Easy to anwser, all the older code would be changes, so the Java team core decided not rewrite the legacy code. The wrong decision for me. 
+It's important to say that the "@FunctionalInterface" annotation do not allow the interface have more than one abstract method. If you not respect this rule, an Exception will be thrown. 
+Neither less important if you decided not to use the annotation, that is totally accepted, you cannot use lambda expressions when this interface has more than one abstract method.
+So I wrote my first Functional Interface using its annotation, 'Validator' was the name that I have chosen. 
+    
+
+  
+
