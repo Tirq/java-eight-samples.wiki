@@ -16,8 +16,8 @@ public class Player {
     }
 ```  
 Then I have created another new entity named 'Team' to join players and return then in two ways: 
-* a mutable team where I can modify players 
-* an immutable team where it is forbidden change the players.
+* a mutable team where is permit modify players. 
+* an immutable team where is forbidden change the players.
 ```java
 public class Team {
     private List<Player> players;
@@ -38,7 +38,7 @@ public class Team {
 	return new Team(players);
     }
 ```
-### 2 - Using loops on the old way and the new way starting with the lambda concepts. 
+### 2 - Using loops in the old and new way starting with the lambda concepts. 
 
 After to give life from the entities, I have created a main class named 'Chapter2' to illustrate the first concepts inside lambda using java and iterating inside players from a team to print their names. 
 The main method start instantiating a new team.
@@ -72,7 +72,7 @@ team.getPlayers().forEach(new Consumer<Player>() {
 			      p.printName();
 			  } });
 ```
-The previews implementations made the code too bored and so big. To resolve this subject, it was create news commands and ways to write code, **using lambda, that in the easy words, the meaning is the easiest way to implement an single method interface.** The Consumer showed before is an good example of it. So code below make real the first lambda commands to print player. 
+The previews implementations made the code too bored and so big. To resolve this subject,the java team created news commands and ways to write code, **using lambda, that in the easy words, the meaning is the easiest way to implement an single method interface.** The Consumer showed before is a good example of it. So the code below makes real the first lambda commands to print player. 
 ```java
 Consumer<Player> shower = p -> p.printName();
 team.getPlayers().forEach(shower);
