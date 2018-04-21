@@ -14,14 +14,14 @@ Runnable r = new Runnable() {
 };
 new Thread(r).start();
 ``` 
-Then I turned the syntax code to use lambda.
+Then I turned the syntax code to use lambda expression.
 ```java
 Runnable r1 = () -> {
     System.out.println("running now...");
 };
 new Thread(r1).start();
 ``` 
-And to finish the 'Running' example, I left the code with a single line, keeping the code cleaner. 
+And to finish the 'Runnable' example, I left the code with a single line, keeping the code cleaner. 
 ```java
 new Thread(() -> System.out.println("running now...")).start();
 ``` 
