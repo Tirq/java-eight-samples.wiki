@@ -52,8 +52,27 @@ It's very easy to create your own Funcional Interface and not to special need be
 
 It's important to say that the "@FunctionalInterface" annotation do not allow the interface have more than one abstract method. If you not respect this rule, an Exception will be thrown. 
 Neither less important if you decided not to use the annotation, that is totally accepted, you cannot use lambda expressions when this interface has more than one abstract method.
-So I wrote my first Functional Interface using its annotation, 'Validator' was the name that I have chosen. 
-    
 
-  
+So I wrote my first Functional Interface using its annotation, 'Validator' was the name that I have chosen. The code is showed below. 
+```java
+@FunctionalInterface
+public interface Validator<T> {
+    boolean isValid(T t);
+}
+```
+Then I decided use my newest Functional Interface in the followed lines from the Chapter3 main class. I wanted to test if a number is odd. The before java 8 implementation was the first one. 
+```java
+Validator<Integer> oddValidator = new Validator<Integer>() {
+    @Override
+    public boolean isValid(Integer t) {
+        return t % 2 != 0;
+    }
+};
+System.out.println("Is 5 odd? " + oddValidator.isValid(5));
+``` 
+Finally I wrote a lambda expression to get the same result, reaching a more beautiful code.   
+```java
+Validator<Integer> oddValidatorLambda = value -> value % 2 != 0;
+System.out.println("Is 5 odd? " + oddValidatorLambda.isValid(5));
+```
 
