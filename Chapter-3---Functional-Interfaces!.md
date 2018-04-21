@@ -40,7 +40,7 @@ The lambda way was wrote in the next lines. First the verbose and bored code.
 ```java
 btn.addActionListener((e) -> {
     System.out.println("Button clicked ...");
-    });
+});
 ``` 
 And to finish this example, the loved single line code implementation.
 ```java
