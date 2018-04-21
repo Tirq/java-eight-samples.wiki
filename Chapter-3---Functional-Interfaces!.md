@@ -46,3 +46,5 @@ And to finish this example, the loved single line code implementation.
 ```java
 btn.addActionListener(e -> System.out.println("Button clicked ..."));
 ```  
+
+### 2 - My owner funcional interfaces
