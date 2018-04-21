@@ -2,9 +2,9 @@
 
 ### 1 - Java Funcional Interfaces examples
 Like said before, the Java compiler only can execute lambda commands in Functional Interfaces. **Functional Interfaces are interfaces where exist just one abstract method**. It's important say that all interface methods are public and abstract by default.
-To elucidate this explanation, I have created a main class named "Chapter3", and in the first lines can be saw examples using two very commons internal java interfaces:
+To elucidate this explanation, I have created a main class named _Chapter3_, and in the first lines can be saw examples using two very commons internal java interfaces:
 
-The first one is the 'Runnable', that used with threads and its implementation before Java 8 was like below.
+The first one is the _Runnable_, that used with threads and its implementation before Java 8 was like below.
 ```java
 Runnable r = new Runnable() {
     @Override
@@ -21,7 +21,7 @@ Runnable r1 = () -> {
 };
 new Thread(r1).start();
 ``` 
-And to finish the 'Runnable' example, I left the code with a single line, keeping the code cleaner. 
+And to finish the _Runnable_ example, I left the code with a single line, keeping the code cleaner. 
 ```java
 new Thread(() -> System.out.println("running now...")).start();
 ``` 
@@ -48,19 +48,19 @@ btn.addActionListener(e -> System.out.println("Button clicked ..."));
 ```  
 
 ### 2 - My own Functional Interface
-It's very easy to create your own Funcional Interface and not to special need be done, the Java compiler has the power to identify a Functional Interface just by its structure. There is an optional Java annotation called '@FunctionalInterface' who can be used or not. But why optional? Easy to anwser, all the older code would be changes, so the Java team core decided not rewrite the legacy code. The wrong decision for me. 
+It's very easy to create your own Funcional Interface and not to special need be done, the Java compiler has the power to identify a Functional Interface just by its structure. There is an optional Java annotation called _@FunctionalInterface_ who can be used or not. But why optional? Easy to anwser, all the older code would be changes, so the Java team core decided not rewrite the legacy code. The wrong decision for me. 
 
-It's important to say that the "@FunctionalInterface" annotation do not allow the interface have more than one abstract method. If you not respect this rule, an Exception will be thrown. 
+It's important to say that the _@FunctionalInterface_ annotation do not allow the interface have more than one abstract method. If you not respect this rule, an exception will be thrown. 
 Neither less important if you decided not to use the annotation, that is totally accepted, you cannot use lambda expressions when this interface has more than one abstract method.
 
-So I wrote my first Functional Interface using its annotation, 'Validator' was the name that I have chosen. The code is showed below. 
+So I wrote my first Functional Interface using its annotation, _Validator_ was the name that I have chosen. The code is showed below. 
 ```java
 @FunctionalInterface
 public interface Validator<T> {
     boolean isValid(T t);
 }
 ```
-Then I decided use my newest Functional Interface in the followed lines from the Chapter3 main class. I wanted to test if a number is odd. The before java 8 implementation was the first one. 
+Then I decided use my newest Functional Interface in the followed lines from the _Chapter3_ main class. I wanted to test if a number is odd. The before java 8 implementation was the first one. 
 ```java
 Validator<Integer> oddValidator = new Validator<Integer>() {
     @Override
@@ -75,7 +75,7 @@ Finally I wrote a lambda expression to get the same result, reaching a more beau
 Validator<Integer> oddValidatorLambda = t -> t % 2 != 0;
 System.out.println("Is 5 odd? " + oddValidatorLambda.isValid(5));
 ```
-I wanted to finish this chapter in the next two lines showing that is allowed **read** a local variable inside an expression lambda, but be aware, changes in the value of the variable are forbidden.
+The last two lines are showing that is allowed **read** a local variable inside an expression lambda, but be aware, changes in the value of the variable are forbidden.
 ```java
 String color = "blue";
 new Thread(() -> System.out.println("The sky is " + color)).start();   
