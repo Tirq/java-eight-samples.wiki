@@ -21,7 +21,7 @@ Runnable r1 = () -> {
 };
 new Thread(r1).start();
 ``` 
-And to finish the 'Running' example, I left the code wrote using a single line, keeping the code cleaner. 
+And to finish the 'Running' example, I left the code with a single line, keeping the code cleaner. 
 ```java
 new Thread(() -> System.out.println("running now...")).start();
 ``` 
