@@ -80,7 +80,7 @@ The last two lines are showing that is allowed **read** a local variable inside 
 String color = "blue";
 new Thread(() -> System.out.println("The sky is " + color)).start();   
 ```
-Well I want finish this chapter whit a curiosity and a question.
+Well I want finish this chapter with a curiosity and a question.
 > The Functional Interfaces, was called to SAM types (Single Abstract Method).
 
 Witch name do you prefer?
