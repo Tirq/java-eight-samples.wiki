@@ -36,7 +36,7 @@ java.awt.Button btn = new Button();
 	}
     });
 ``` 
-The lambda way was wrote in the next lines. First the verbose and pain code.
+The lambda way was wrote in the next lines. First the verbose and bored code.
 ```java
 btn.addActionListener((e) -> {
     System.out.println("Button clicked ...");
