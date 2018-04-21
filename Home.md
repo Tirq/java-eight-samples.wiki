@@ -1,6 +1,8 @@
 # java-eight-samples
 
 First of all, welcome and enjoy... 
+
+
 This is a resume about the java eight functionalities based on the book **"Java 8 Prático - Lambdas, Streams e os novos recursos"** from casa do código. 
 
  The two main objectives from this project are:
