@@ -53,7 +53,7 @@ It's very easy to create your own Funcional Interface and not to special need be
 It's important to say that the _@FunctionalInterface_ annotation do not allow the interface have more than one abstract method. If you not respect this rule, an exception will be thrown. 
 Neither less important if you decided not to use the annotation, that is totally accepted, you cannot use lambda expressions when this interface has more than one abstract method.
 
-So I wrote my first Functional Interface using its annotation, _Validator_ was the name that I have chosen. The code is showed below. 
+So  with this knowledge, I wrote my first Functional Interface using its annotation, _Validator_ was the name that I have chosen. The code is showed below. 
 ```java
 @FunctionalInterface
 public interface Validator<T> {
