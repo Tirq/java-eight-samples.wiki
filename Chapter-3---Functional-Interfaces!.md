@@ -75,4 +75,8 @@ Finally I wrote a lambda expression to get the same result, reaching a more beau
 Validator<Integer> oddValidatorLambda = t -> t % 2 != 0;
 System.out.println("Is 5 odd? " + oddValidatorLambda.isValid(5));
 ```
-
+I wanted to finish this chapter in the next two lines showing that is allowed **read** a local variable inside an expression lambda, but be aware, changes in the value of the variable are forbidden.
+```java
+String color = "blue";
+new Thread(() -> System.out.println("The sky is " + color)).start();   
+```
