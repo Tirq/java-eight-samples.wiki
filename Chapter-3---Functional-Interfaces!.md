@@ -81,5 +81,5 @@ String color = "blue";
 new Thread(() -> System.out.println("The sky is " + color)).start();   
 ```
 Well I want finish this chapter whit an curiosity and a question.
-The Functional Interfaces, was called to SAM types (Single Abstract Method).
-Witch one do you prefer?   
+> The Functional Interfaces, was called to SAM types (Single Abstract Method).
+Witch name do you prefer?    
