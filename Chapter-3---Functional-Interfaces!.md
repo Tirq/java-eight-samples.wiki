@@ -48,7 +48,7 @@ btn.addActionListener(e -> System.out.println("Button clicked ..."));
 ```  
 
 ### 2 - My own Functional Interface
-It's very easy to create your own Funcional Interface and not to special need be done, the Java compiler has the power to identify a Functional Interface just by its structure. There is an optional Java annotation called _@FunctionalInterface_ who can be used or not. But why optional? Easy to anwser, all the older code would be changes, so the Java team core decided not rewrite the legacy code. The wrong decision for me. 
+It's very easy to create your own Funcional Interface and not to special need be done, the Java compiler has the power to identify a Functional Interface just by its structure. There is an optional Java annotation called _@FunctionalInterface_ who can be used or not. But why optional? Easy to anwser, all the older code would be changes, so the Java team core decided not rewrite the legacy code. A questionable decision for me. 
 
 It's important to say that the _@FunctionalInterface_ annotation do not allow the interface have more than one abstract method. If you not respect this rule, an exception will be thrown. 
 Neither less important if you decided not to use the annotation, that is totally accepted, you cannot use lambda expressions when this interface has more than one abstract method.
