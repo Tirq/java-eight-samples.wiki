@@ -1,4 +1,4 @@
-## Chapter 3 - Functional Interfaces - One method! 
+## Chapter 3 - Functional Interfaces - One method! Just it!
 
 ### 1 - Java Funcional Interfaces examples
 Like said before, the Java compiler only can execute lambda commands in Functional Interfaces. **Functional Interfaces are interfaces where exists just one abstract method**. It's important say that all interface methods are public and abstract by default.
