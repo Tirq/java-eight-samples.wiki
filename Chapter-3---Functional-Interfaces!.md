@@ -80,7 +80,7 @@ I wanted to finish this chapter in the next two lines showing that is allowed **
 String color = "blue";
 new Thread(() -> System.out.println("The sky is " + color)).start();   
 ```
-Well I want finish this chapter whit an curiosity and a question.
+Well I want finish this chapter whit a curiosity and a question.
 > The Functional Interfaces, was called to SAM types (Single Abstract Method).
 
 Witch name do you prefer?
