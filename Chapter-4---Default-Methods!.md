@@ -24,5 +24,5 @@ public interface Consumer<T> {
         return (T t) -> { accept(t); after.accept(t); };
     }
 }
-```java
+```
 We can note that the interface have the optional annotation _@FuncionalInterface_, also the _accept_ method is the **single abstract method**, and finally the _andThen_ method is the **default method**. The last method responsibility is execute some logic in the sequence, given us the power of compose different scenarios with pieces of  reusable codes.
