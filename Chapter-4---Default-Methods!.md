@@ -38,6 +38,23 @@ Consumer<Player> printNumber = p -> p.printNumber();
 team.getPlayers().forEach(printName.andThen(printNumber));
 ```
 ### 3 - The removeIf default method
-A new world of possibilities opened with the arrive of default methods, and one example of this is a new default method created in the _Collection_ interface, its name is _removeIf_ and promise makes easier the task of removing an item in a list, and the the next lines of _Chapter4_ class, I have written some examples of this new method.
-
- 
+A new world of possibilities opened with the arrive of default methods, and one example of this is a new default method created in the _Collection_ interface, its name is _removeIf_ and promise makes easier the task of removing an item in a list using a predicate to decided if remove or not. Below you will see the next lines of _Chapter4_ class, where I have written some examples of this new method. The first lines create a predicate without using Lambda expression to test if the player number is greater than 11, and finally, the predicate is used in the _removeIf_ default method.
+```java
+Predicate<Player> predicate = new Predicate<Player>() {
+    @Override
+    public boolean test(Player t) {
+        return t.getNumber() > 11;
+    }
+};
+team.getPlayers().removeIf(predicate);
+```
+The follows two lines, show how to create a predicate using Lambda expression and reduce lines from the code explained before.
+```java
+Predicate<Player> predicateLambda = t -> t.getNumber() > 11;
+team.getPlayers().removeIf(predicateLambda);
+```  
+Finally the last example is using shortest way to write the same operation, just the necessary code. 
+```java
+team.getPlayers().removeIf(p -> p.getNumber() > 11);
+``` 
+As I said before, I created a team with mutalbe player
