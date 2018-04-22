@@ -62,6 +62,6 @@ Finally the last example is using shortest way to write the same operation, just
 ```java
 team.getPlayers().removeIf(p -> p.getNumber() > 11);
 ``` 
-As I said before, I created a team with mutalbe player
+As I said before, I created a team with mutable player, because the _removeIf_ method use inside the _remove_ method, a known and old method belongs to the List interface, and as you should guess, the _remove_ method thrown an UnsupportedOperationException if you try remove an item from a immutable list. 
 
  
