@@ -37,7 +37,7 @@ Consumer<Player> printName = p -> p.printName();
 Consumer<Player> printNumber = p -> p.printNumber();
 team.getPlayers().forEach(printName.andThen(printNumber));
 ```
-The result of the previous code is like bellow for each player belongs to the team.
+The result of the previous code is like bellow for each player who belongs to the team.
 ```java
 The player name is: <name>
 The player number is: <number>
