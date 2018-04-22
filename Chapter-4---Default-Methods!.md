@@ -13,7 +13,7 @@ default void forEach(Consumer<? super T> action) {
 }
 
 ```
-### 2 - The Consumer and its default methods
+### 2 - The Consumer and its method
 As we have seen previously, the _forEach_ method receives a _Consumer_. The _Consumer_ is a _Functional Interface_ because have just one abstract method, but it can have another default methods, and to show this situation, below follows the _Consumer_ interface.
 ```java
 @FunctionalInterface
