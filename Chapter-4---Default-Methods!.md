@@ -31,7 +31,7 @@ After to understand the _default methods_, I decided to create the main class na
 ```java
 Team team = Team.getMutableTeam();
 ```
-Then I gave life to a new scenario when the name player is printed before, and in the sequence, its number is shown using the newest method created at _Player_ class, but it is so simple, that does not worth explain it. 
+Then, I gave life to a new scenario where the name player is printed before, and in the sequence, its number is shown, using the newest method created at _Player_ class, but it is so simple, who does not worth explain it. 
 ```java
 Consumer<Player> printName = p -> p.printName();
 Consumer<Player> printNumber = p -> p.printNumber();
