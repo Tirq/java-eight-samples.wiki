@@ -27,12 +27,17 @@ public interface Consumer<T> {
 ```
 We can note that the _Consumer_ interface have the optional annotation _@FuncionalInterface_, also the _accept_ method is doing the paper of the **single abstract method**, and finally the _andThen_ method is one of many **default methods** who an interface can have. The last method responsibility is execute some logic in the sequence, given us the power of compose different scenarios with pieces of reusable codes.
 
-After to understand the _default methods_, I decided to create the main class named _Chapter4_ and give life a new scenario when the name player is printed before and in the sequence, its number is shown.
+After to understand the _default methods_, I decided to create the main class named _Chapter4_, and in the first line, I have created a new team, but different in the _Chapter2_ team, this one has a mutable team and soon you will understand why.  
 ```java
 Team team = Team.getMutableTeam();
-		Consumer<Player> printName = p -> p.printName();
-		Consumer<Player> printNumber = p -> p.printNumber();
-		System.out.println("a - default method andThen...");
-		team.getPlayers().forEach(printName.andThen(printNumber));
 ```
+Then I gave life to a new scenario when the name player is printed before, and in the sequence, its number is shown using the newest method created at _Player_ class, but it is so simple, that does not worth explain it. 
+```java
+Consumer<Player> printName = p -> p.printName();
+Consumer<Player> printNumber = p -> p.printNumber();
+team.getPlayers().forEach(printName.andThen(printNumber));
+```
+### 3 - The removeIf default method
+A new world of possibilities opened with the arrive of default methods, and one example of this is a new default method created in the _Collection_ interface, its name is _removeIf_ and promise makes easier the task of removing an item in a list, and the the next lines of _Chapter4_ class, I have written some examples of this new method.
 
+ 
