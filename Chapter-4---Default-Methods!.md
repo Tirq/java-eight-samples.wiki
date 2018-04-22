@@ -62,7 +62,7 @@ Finally the last example is using the shortest way to write the same operation, 
 ```java
 team.getPlayers().removeIf(p -> p.getNumber() > 11);
 ``` 
-As I said before, I created a team with mutable players, because the _removeIf_ method use internally the _remove_ method, a known and old method belongs to the List interface, and as you should guess, the _remove_ method thrown an _UnsupportedOperationException_ if you try remove an item from a immutable list, what is tottaly acepted. 
+As I said before, I created a team with mutable players, because the _removeIf_ method use internally the _remove_ method, a known and old method belongs to the List interface, and as you should guess, the _remove_ method thrown an _UnsupportedOperationException_ if you try remove an item from an immutable list, what is tottaly acepted. 
 
 So, do not forget the main purpose of the default methods: **they were added to the Java language evolve interfaces without break the legacy code**. That is all for now. 
 
