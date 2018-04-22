@@ -1,8 +1,8 @@
 ## Chapter 3 - Functional Interfaces - One method! Just it!
 
-### 1 - Java Funcional Interfaces examples
-Like said before, the Java compiler only can execute lambda commands in Functional Interfaces. **Functional Interfaces are interfaces where exists just one abstract method**. It's important say that all interface methods are public and abstract by default.
-To elucidate this explanation, I have created a main class named _Chapter3_, and in the first lines can be saw examples using two very commons internal java interfaces:
+### 1 - Java Functional Interfaces examples
+Like said before, the Java compiler only can execute lambda commands in Functional Interfaces. **Functional Interfaces are interfaces where exists just one abstract method**. It's important to say that all interface methods are public and abstract by default.
+To elucidate this explanation, I have created a main class named _Chapter3_, and in the first lines can be sawed examples using two very commons internal java interfaces:
 
 The first one is the _Runnable_, that used with threads and its implementation before Java 8 was like below.
 ```java
@@ -26,7 +26,7 @@ And to finish the _Runnable_ example, I left the code with a single line, keepin
 new Thread(() -> System.out.println("running now...")).start();
 ``` 
 
-The second one chose, was the old swing java button and its action when clicked it. As usual, the start code was wrote using the before Java 8 way.
+The second one chose, was the old swing java button and its action when clicked it. As usual, the start code was written using the before Java 8 way.
 ```java
 java.awt.Button btn = new Button();
     btn.addActionListener(new ActionListener() {
@@ -48,19 +48,19 @@ btn.addActionListener(e -> System.out.println("Button clicked ..."));
 ```  
 
 ### 2 - My own Functional Interface
-It's very easy to create your own Funcional Interface and not to special need be done, the Java compiler has the power to identify a Functional Interface just by its structure. There is an optional Java annotation called _@FunctionalInterface_ who can be used or not. But why optional? Easy to anwser, all the older code would be changes, so the Java team core decided not rewrite the legacy code. A questionable decision for me. 
+It's very easy to create your own Functional Interface and not to special need be done, the Java compiler has the power to identify a Functional Interface just by its structure. There is an optional Java annotation called _@FunctionalInterface_ who can be used or not. But why optional? Easy to answer, all the older code would change, so the Java team core decided not rewrite the legacy code. A questionable decision for me. 
 
-It's important to say that the _@FunctionalInterface_ annotation do not allow the interface have more than one abstract method. If you not respect this rule, an exception will be thrown. 
+It's important to say that the _@FunctionalInterface_ annotation does not allow the interface have more than one abstract method. If you do not respect this rule, an exception will be thrown. 
 Neither less important if you decided not to use the annotation, that is totally accepted, you cannot use lambda expressions when this interface has more than one abstract method.
 
-So  with this knowledge, I wrote my first Functional Interface using its annotation, _Validator_ was the name that I have chosen. The code is showed below. 
+So with this knowledge, I wrote my first Functional Interface using its annotation, _Validator_ was the name that I have chosen. The code is showed below. 
 ```java
 @FunctionalInterface
 public interface Validator<T> {
     boolean isValid(T t);
 }
 ```
-Then I decided use my newest Functional Interface in the followed lines from the _Chapter3_ main class. I wanted to test if a number is odd. The before java 8 implementation was the first one. 
+Then I decided to use my newest Functional Interface in the followed lines from the _Chapter3_ main class. I wanted to test if a number is odd. The before Java 8 implementation was the first one. 
 ```java
 Validator<Integer> oddValidator = new Validator<Integer>() {
     @Override
@@ -83,7 +83,7 @@ new Thread(() -> System.out.println("The sky is " + color)).start();
 Well I want finish this chapter with a curiosity and a question.
 > The Functional Interfaces, was called to SAM types (Single Abstract Method).
 
-Witch name do you prefer?
+Which name do you prefer?
 
 a - Functional Interface
 
