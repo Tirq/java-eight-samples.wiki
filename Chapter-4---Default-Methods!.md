@@ -25,7 +25,7 @@ public interface Consumer<T> {
     }
 }
 ```
-We can note that the _Consumer_ interface have the optional annotation _@FuncionalInterface_, also the _accept_ method is doing the paper of the **single abstract method**, and finally the _andThen_ method is one of many **default methods** who an interface can have. The last method responsibility is execute some logic in the sequence, given us the power of compose different scenarios with pieces of reusable codes.
+We can note that the _Consumer_ interface has the optional annotation _@FuncionalInterface_, also the _accept_ method is doing the paper of the **single abstract method**, and finally the _andThen_ method is one of many **default methods** who an interface can have. The last method responsibility is to execute some logic in the sequence, give us the power of composing different scenarios with pieces of reusable codes.
 
 After to understand the _default methods_, I decided to create the main class named _Chapter4_, and in the first line, I have created a new team, but different in the _Chapter2_ team, this one has a mutable team and soon you will understand why.  
 ```java
