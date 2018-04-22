@@ -58,7 +58,7 @@ The follows two lines, show how to create a predicate using Lambda expression an
 Predicate<Player> predicateLambda = t -> t.getNumber() > 11;
 team.getPlayers().removeIf(predicateLambda);
 ```  
-Finally the last example is using shortest way to write the same operation, just the necessary code. 
+Finally the last example is using the shortest way to write the same operation, just the necessary code. 
 ```java
 team.getPlayers().removeIf(p -> p.getNumber() > 11);
 ``` 
