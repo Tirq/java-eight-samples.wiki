@@ -14,7 +14,7 @@ default void forEach(Consumer<? super T> action) {
 
 ```
 ### 2 - The Consumer and its default methods
-As we have seen previously, the _forEach_ method receives a _Consumer. The _Consumer_ is a _Functional Interface_ because have just one abstract method, but its can have another default methods, and to show this situation, below follows the _Consumer_ interface.
+As we have seen previously, the _forEach_ method receives a _Consumer. The _Consumer_ is a _Functional Interface_ because have just one abstract method, but it can have another default methods, and to show this situation, below follows the _Consumer_ interface.
 ```java
 @FunctionalInterface
 public interface Consumer<T> {
@@ -25,4 +25,6 @@ public interface Consumer<T> {
     }
 }
 ```
-We can note that the interface have the optional annotation _@FuncionalInterface_, also the _accept_ method is the **single abstract method**, and finally the _andThen_ method is the **default method**. The last method responsibility is execute some logic in the sequence, given us the power of compose different scenarios with pieces of  reusable codes.
+We can note that the _Consumer_ interface have the optional annotation _@FuncionalInterface_, also the _accept_ method is doing the paper of the **single abstract method**, and finally the _andThen_ method is one of many **default methods** who an interface can have. The last method responsibility is execute some logic in the sequence, given us the power of compose different scenarios with pieces of reusable codes.
+
+After to understand the _default methods_, I decided to create the 
