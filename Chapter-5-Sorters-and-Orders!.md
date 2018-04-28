@@ -57,7 +57,7 @@ And descending - z to a.
 ```java
 legends.sort(Comparator.reverseOrder());
 ```
-### 3 - Optimization with Autoboxing
+### 4 - Optimization with Autoboxing
 To make the sorter functionality faster avoiding unnecessaries autoboxing like _primitive long to Long_, _primitive int to Integer_ and _primitive double to Double_, the Java team have created variances of _comparing_ methods for each one of these situations. In the last lines of _Chapter5_, I wrote two ways to order players by the number, the first one is more didactic.
 ```java
 ToIntFunction<Player> number= p -> p.getNumber();
