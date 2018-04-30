@@ -67,7 +67,7 @@ And to finnaly the same implemantation but using less code.
 ```java
 team.getPlayers().sort(Comparator.comparingInt(p -> p.getNumber()));
 ```
-Well, now we know, there are a lot of possibilities to order elements and the almost cases, the less code is the best choise. Don't you know?  
+Well, now we know, there are a lot of possibilities to order elements and the almost cases, the less code is the best choise. Don't you think?  
 
 
  
