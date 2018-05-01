@@ -54,7 +54,7 @@ BiFunction<String,Integer,  Player> biFunction = Player::new;
 Player m10 = biFunction.apply("Leonel Messi", 10);
 ```
 ### 5 - Using Method References to another case
-The power of _Method Reference_ is big and can use for many purposes, for example, work with _static methods_. Below you can see the three last peaces of code from _Chapter6_ using the static method _Math.max_> The first peace of code is an example without worries about autoboxing. 
+The power of _Method Reference_ is big and can use for many purposes, for example, work with _static methods_. Below you can see the three last peaces of code from _Chapter6_ using the static method _Math.max_. The first peace of code is an example without worries about autoboxing. 
 ```java
 BiFunction<Integer, Integer, Integer> max = Math::max;
 System.out.println(max.apply(100, 50));
