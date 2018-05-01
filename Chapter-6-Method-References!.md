@@ -37,7 +37,7 @@ Runnable r = seedorf::printName;
 r.run();
 ```
 ### 4 - Using Method References to Constructor Reference
-We can use _Method References_ to handle with object constructors, this operation is called to _Contructor Reference_. We need use this functionality with _Functional Iterfaces_, so I decided to use in my Java main class, an interface called _Supplier_. But don't worry, it's easy to understand.
+We can use _Method References_ to handle object constructors, this operation is called to _Contructor Reference_. We need use this functionality with _Functional Interfaces_, so I decided to use in my Java main class, an interface called _Supplier_. But don't worry, it's easy to understand.
 ```java
 Supplier<Player> supplier = Player::new;
 Player player = supplier.get();
@@ -47,13 +47,13 @@ I some cases, we need pass one or more arguments to the constructor. In the next
 Function<String, Player> function = Player::new;
 Player cr7 = function.apply("Cristiano Ronaldo");
 ```
-If we need pass two arguments, easy peazy. The Java team created an interface named _BiFunction_ for these cases. If you need more then two arguments, so, you will create your own functional interface to deal these situations.
+If we need pass two arguments, easy peasy. The Java team created an interface named _BiFunction_ for these cases. If you need more then two arguments, so, you will create your own functional interface to deal these situations.
 ```java
 BiFunction<String,Integer,  Player> biFunction = Player::new;
 Player m10 = biFunction.apply("Leonel Messi", 10);
 ```
 ### 5 - Using Method References to another case
-The power of _Method Reference_ is big and can use for many purposes, for example, work with _static methods_. Below you can see the three last peaces of code from _Chapter6_ using the static method _Math.max_, the first peace of code is an example without worries of autoboxing. 
+The power of _Method Reference_ is big and can use for many purposes, for example, work with _static methods_. Below you can see the three last peaces of code from _Chapter6_ using the static method _Math.max_> The first peace of code is an example without worries about autoboxing. 
 ```java
 BiFunction<Integer, Integer, Integer> max = Math::max;
 System.out.println(max.apply(100, 50));
@@ -63,7 +63,7 @@ The second peace of code is thinking about the autoboxing of return from a metho
 ToIntBiFunction<Integer,Integer> max1 = Math::max;
 System.out.println(max1.applyAsInt(10, 5));
 ```
-The last is more professional because in this case, we are thinking about every autoboxing (three in this case) from this operation and not only the return. 
+The last is more professional because in this case, we are thinking about every autoboxing (three in this case) from this operation and not only the return like before. 
 ```java
 IntBinaryOperator max2 = Math::max;
 System.out.println(max2.applyAsInt(10, 5));
