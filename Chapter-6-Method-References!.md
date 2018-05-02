@@ -2,7 +2,7 @@
 
 ### 1 - Meeting method references
 
-As we have seen in the previous chapters, the _Lambda Expressions_ can be used together with _Functional Interfaces_. With the __Lambda Expressions_ we have already a lot of benefits, like cleaner and less code, but the Java team decided to cleaner, even more, the syntax and create a new functionality called _Method Reference_. I have created a java main class named _Chapter6_ to write some codes and explain details of _Method References_. And the first lines show how to print the player names of a team starting with _Lambda_ way.
+As we have seen in the previous chapters, the _Lambda Expressions_ can be used together with _Functional Interfaces_. With the _Lambda Expressions_ we have already a lot of benefits, like cleaner and less code, but the Java team decided to cleaner, even more, the syntax and create a new functionality called _Method Reference_. I have created a java main class named _Chapter6_ to write some codes and explain details of _Method References_. And the first lines show how to print the player names of a team starting with _Lambda_ way.
 ```java
 Team team = Team.getImmutableTeam();
 team.getPlayers().forEach(p -> p.printName());
