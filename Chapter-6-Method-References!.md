@@ -22,7 +22,7 @@ And if we want to turn this operation more complex and order using the number of
 team.getPlayers().sort(Comparator.comparing(Player::getName)
                                  .thenComparingInt(Player::getNumber));
 ```
-So far so good, but we can let improve this code and solve the feared _nullPointerException_, putting the player names like null in the first on the list using the _nullsFirst_ or _nullsLast_ to make the opposite. 
+So far so good, but we can let better this code and solve the feared _nullPointerException_, putting the player names like null in the first on the list using the _nullsFirst_ or _nullsLast_ to make the opposite. 
 ```java
 team.getPlayers().sort(Comparator.nullsFirst(Comparator.comparing(Player::getName)));
 ``` 
