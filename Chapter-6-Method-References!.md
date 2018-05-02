@@ -38,12 +38,12 @@ Runnable r = seedorf::printName;
 r.run();
 ```
 ### 4 - Using Method References to Constructor Reference
-We can use _Method References_ to handle object constructors, this operation is called to _Contructor Reference_. We need use this functionality with _Functional Interfaces_, so I decided to use in my Java main class, an interface called _Supplier_. But don't worry, it's easy to understand.
+We can use _Method References_ to handle object constructors, this operation is called to _Constructor Reference_. We need use this functionality with _Functional Interfaces_, so I decided to use in my Java main class, an interface called _Supplier_. But don't worry, it's easy to understand.
 ```java
 Supplier<Player> supplier = Player::new;
 Player player = supplier.get();
 ```
-I some cases, we need pass one or more arguments to the constructor. In the next line, I wrote a constructor who receives the name, using the interface called _Function_.
+In some cases, we need pass one or more arguments to the constructor. In the next line, I wrote a constructor who receives the name, using the interface called _Function_.
 ```java
 Function<String, Player> function = Player::new;
 Player cr7 = function.apply("Cristiano Ronaldo");
